@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Tech AI Ops"
+version = "1.0.0"
+id = "artifacts/tech-ai-ops"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 22977
+
+[services.development]
+run = "pnpm --filter @workspace/tech-ai-ops run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/tech-ai-ops", "run", "build" ]
+publicDir = "artifacts/tech-ai-ops/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "22977"
+BASE_PATH = "/"

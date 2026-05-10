@@ -1,0 +1,26 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "qrDRBMRrXIRvOSzxK7vVp"
+uri = "file://artifacts/tech-ai-ops/public/portfolio-1.png"
+type = "image"
+title = "Website UI concept mockup"
+
+[[generated]]
+id = "oTTjg_sJA1Y8_sMgCOtVP"
+uri = "file://artifacts/tech-ai-ops/public/portfolio-2.png"
+type = "image"
+title = "Billing software dashboard"
+
+[[generated]]
+id = "VfVZAdEXMmQHLx76Kg8xs"
+uri = "file://artifacts/tech-ai-ops/public/portfolio-3.png"
+type = "image"
+title = "Marketing analytics dashboard"
+
+[[generated]]
+id = "vViaExBVIg1w7uWSweX0v"
+uri = "file://artifacts/tech-ai-ops/public/portfolio-4.png"
+type = "image"
+title = "AI dashboard concept"

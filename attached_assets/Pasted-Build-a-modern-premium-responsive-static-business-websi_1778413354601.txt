@@ -1,0 +1,171 @@
+Build a modern, premium, responsive static business website for a company called “Tech AI Ops”.
+
+The website will be hosted on GitHub Pages and connected with the custom domain:
+http://www.techaiops.online/
+
+IMPORTANT:
+
+* Use only HTML, CSS, JavaScript, and optionally Tailwind CSS
+* Do NOT use backend/database/authentication/server-side code
+* Fully static website
+* GitHub Pages compatible
+* Production-ready clean code
+
+Brand Style:
+
+* Use LIGHT COLOR THEME inspired by our logo
+* Main colors:
+
+  * White
+  * Light blue
+  * Cyan
+  * Purple gradients
+  * Soft orange accents
+* Modern AI startup aesthetic
+* Glassmorphism UI
+* Soft shadows
+* Smooth animations
+* Clean premium SaaS design
+* Mobile responsive
+* Fast loading
+
+Company Information:
+Company Name: Tech AI Ops
+
+Tagline:
+“Automate. Optimize. Outperform.”
+
+CEO & Founder:
+AJ MD RS TALHA
+
+Contact Information:
+Phone: 01608-033821
+Email: [techaiops1@gmail.com](mailto:techaiops1@gmail.com)
+Website: http://www.techaiops.online/
+
+Facebook Page:
+https://www.facebook.com/share/1CPQ1iAS78/
+
+WhatsApp Link:
+https://wa.me/8801608033821
+
+Services:
+
+1. Facebook Marketing
+2. Website Creation
+3. Domain & Hosting
+4. Billing Software
+5. Business Automation
+6. AI Solutions
+
+Website Structure:
+
+1. Sticky Modern Navbar
+   Include:
+
+* Logo
+* Home
+* About
+* Services
+* Portfolio
+* Contact
+* CTA button
+
+2. Hero Section
+   Create a stunning modern hero section with:
+
+* AI-themed business illustration
+* Gradient glowing background
+* Large heading:
+  “Smart Digital Solutions For Modern Businesses”
+* Subtitle about AI-powered business growth and automation
+* Buttons:
+
+  * Contact Us
+  * Get Started
+
+3. About Section
+   Explain:
+   Tech AI Ops helps businesses grow using:
+
+* AI-powered solutions
+* Marketing strategies
+* Website creation
+* Hosting services
+* Business automation
+* Software solutions
+
+Mention:
+Founded and led by AJ MD RS TALHA
+
+4. Services Section
+   Create modern service cards with icons and hover effects for:
+
+* Facebook Marketing
+* Website Creation
+* Domain & Hosting
+* Billing Software
+* Business Automation
+* AI Solutions
+
+5. Why Choose Us Section
+   Include:
+
+* Modern Technology
+* Fast Support
+* Affordable Solutions
+* AI Automation
+* Reliable Service
+* Professional Design
+
+6. Portfolio / Showcase Section
+   Display:
+
+* Website UI mockups
+* Billing software dashboard
+* Marketing analytics
+* AI dashboard concepts
+* Professional business visuals
+
+7. Testimonials Section
+   Add 3 professional testimonial cards.
+
+8. Contact Section
+   Display:
+
+* Phone Number
+* Email Address
+* Facebook Page Button
+* WhatsApp Button
+* Contact CTA
+
+9. Footer
+   Include:
+
+* Company logo
+* Quick links
+* Social links
+* Copyright text:
+  “© 2026 Tech AI Ops. All Rights Reserved.”
+
+Technical Features:
+
+* SEO optimized
+* Semantic HTML
+* Smooth scrolling
+* Scroll animations
+* Interactive hover effects
+* Loading animation
+* Floating particles or gradient background effects
+* Responsive hamburger menu
+* Clean reusable code structure
+
+Generate:
+
+* index.html
+* style.css
+* script.js
+* assets folder
+* README.md
+
+Make the website look like a modern premium AI startup website similar to advanced SaaS company landing pages.
